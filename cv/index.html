@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xayna · CV</title>
+<meta name="description" content="xayna — design engineer, software engineer, applied AI/ML, frontend.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, editorial, quietly confident — a CV a founder reads in 30 seconds.
+   IDEA: a well-set index card; one line per thing, place and year on the right.
+   PICTURE: the name block + a live availability strip.
+   COLOUR and TYPE: icy white / Apple black, iPhone-blue accent; Outfit headings, Inter body.
+   LAYOUT: one column, sections with hanging labels on wide screens. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f7fafc,#000);--ink:light-dark(#111418,#f2f3f5);--mute:light-dark(#5b6470,#9aa1ab);
+  --line:light-dark(#e3e8ee,#1f2125);--accent:light-dark(#3a6ea5,#8fb8e3);--chip:light-dark(#eef3f8,#15181c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;transition:text-decoration-color .2s}
+a:hover{text-decoration-color:var(--accent)}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,18px) 64px}
+header{display:grid;gap:16px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.headtop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1{font:600 clamp(40px,7vw,56px)/1.02 Outfit,sans-serif;letter-spacing:-.02em;margin:0}
+.dl{display:inline-flex;align-items:center;gap:8px;font:500 15px Inter,sans-serif;background:var(--ink);color:var(--bg);text-decoration:none;border-radius:999px;padding:11px 20px;min-height:44px}
+.dl:hover{opacity:.86}
+.role{font:500 19px/1.4 Outfit,sans-serif;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--mute);font-size:15px}
+.meta a{color:var(--ink)}
+.now{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:#34c759;animation:pulse 2.4s infinite;flex:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,199,89,.5)}70%{box-shadow:0 0 0 8px rgba(52,199,89,0)}100%{box-shadow:0 0 0 0 rgba(52,199,89,0)}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.summary{font-size:17px;max-width:66ch;margin:28px 0 0}
+section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 32px;padding:32px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font:500 15px/1.6 Outfit,sans-serif;color:var(--mute);margin:0;padding-top:2px}
+h4{font:500 13px/1.4 Inter,sans-serif;color:var(--accent);margin:26px 0 12px}h4:first-child{margin-top:2px}
+.item{margin-bottom:22px}.item:last-child{margin-bottom:0}
+.top{display:flex;justify-content:space-between;gap:4px 16px;align-items:baseline;flex-wrap:wrap}
+h3{font:600 17px/1.35 Outfit,sans-serif;margin:0}
+h3 small{font:400 15px Inter,sans-serif;color:var(--mute)}
+.when{font-size:14px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.where{color:var(--accent)}
+.sub{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.item p{margin:4px 0 0}
+ul{margin:6px 0 0;padding-left:18px}li{margin:3px 0}li::marker{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.skillrow{margin-bottom:14px}.skillrow:last-child{margin-bottom:0}.skillrow b{display:block;font:500 14px Outfit,sans-serif;color:var(--mute);margin-bottom:6px}
+.plain{list-style:none;padding:0;margin:0}
+footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:var(--mute);font-size:14px;padding-top:28px;border-top:1px solid var(--line)}
+a:focus-visible,.dl:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:640px){section{grid-template-columns:1fr;gap:14px}.when{text-align:left}}
+@media print{
+  :root{color-scheme:light}body{background:#fff;font-size:12px}
+  .wrap{padding:0;max-width:none}.now,.dl,footer{display:none}
+  section{padding:14px 0;grid-template-columns:110px 1fr}
+  h1{font-size:32px}.summary{font-size:13px;margin-top:12px}header{padding-bottom:12px}
+  .item{margin-bottom:10px;break-inside:avoid}a{text-decoration:none}@page{margin:14mm}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header>
+  <div class="headtop">
+    <h1>xayna</h1>
+    <a class="dl" href="xayna-cv.pdf" download>Download CV (PDF)</a>
+  </div>
+  <p class="role">Design Engineer · Software Engineer · Applied AI/ML · Frontend</p>
+  <div class="meta">
+    <span>Lahore, Pakistan</span>
+    <a href="mailto:work@xayna.dev">work@xayna.dev</a>
+    <a href="https://xayna.dev">xayna.dev</a>
+    <a href="https://github.com/xaynakive">github.com/xaynakive</a>
+    <a href="https://www.linkedin.com/in/xayna">linkedin.com/in/xayna</a>
+  </div>
+  <div class="now"><span class="dot" aria-hidden="true"></span>Open to remote now · relocation from fall 2028</div>
+</header>
+
+<p class="summary">Design engineer with 7+ years of building for the web, from hand-coded Neocities pages to animated, interactive interfaces. I design every pixel and write the code that makes it move, with a background in applied ML and security.</p>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div>
+    <div class="item">
+      <div class="top"><h3>Growth &amp; Product Intern <small>· VetraAI</small></h3><span class="when"><span class="where">Remote (US)</span> · Nov 2026 – Present</span></div>
+      <ul>
+        <li>Lead growth and outreach for an AI canvas tool for web-style slides, interactive demos and animations.</li>
+        <li>Beta-tested the product before joining.</li>
+        <li>Suggested the team secure the vetra.ai domain, which they bought.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Software Engineering Fellow <small>· Hash</small></h3><span class="when"><span class="where">Remote (ID)</span> · Aug – Oct 2026</span></div>
+      <ul>
+        <li>Selected as 1 of 16 fellows from 150+ applicants for the inaugural 8-week Cohort 1.</li>
+        <li>Built a Security Learning Journal app in Flask and SQLite against a defined engineering brief.</li>
+        <li>Shipped weekly milestones as stacked GitHub pull requests, iterating on code-review feedback.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>AI/ML Intern <small>· Call Connect AI</small></h3><span class="when"><span class="where">Remote (UK)</span> · Apr 2025 – Sep 2026</span></div>
+      <p class="sub">Intern, Jul – Sep 2026 · Contributor, Apr 2025 – Jul 2026</p>
+      <ul>
+        <li>Developed an NLP emotion-classification model for call-centre transcripts, detecting customer sentiment across multiple emotion categories.</li>
+        <li>Systematically tested AI-generated responses and documented edge cases to improve output reliability and robustness.</li>
+        <li>Worked remotely with a UK-based team for 1.5 years, progressing from contributor to intern.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Founder &amp; Product Designer <small>· PixelFiles</small></h3><span class="when"><span class="where">Remote (CH)</span> · Nov 2024 – Oct 2026</span></div>
+      <ul>
+        <li>Founded a retro/VHS-inspired presentation-template studio for students, professionals and early-stage businesses.</li>
+        <li>Designed 100+ animated slides across multiple themes, formats and colour systems.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Independent Web Developer &amp; Designer</h3><span class="when"><span class="where">Remote</span> · Jan 2019 – Dec 2025</span></div>
+      <ul>
+        <li>Designed custom Carrd sites for creators and fan accounts, finding clients through Discord communities.</li>
+        <li>Hand-coded Neocities sites in HTML and CSS, experimenting with expressive layouts.</li>
+        <li>Built a public Carrd resource hub of code snippets, embeds and tutorials for other site builders.</li>
+        <li>Published an early npm package and reusable frontend resources (open source, 2021 – 2024).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Work</h2>
+  <div>
+    <h4>Design engineering &amp; frontend</h4>
+    <div class="item">
+      <div class="top"><h3>MEOW <small>· open-source website builder</small></h3><span class="when">In progress</span></div>
+      <p class="sub">HTML, CSS, JavaScript</p>
+      <ul>
+        <li>An open-source, guided website builder played like a dress-up game: visual choices in, clean exportable HTML/CSS/JS out.</li>
+        <li>Built around a two-library design system: lipgloss.css (styling framework) and Vanity (animated component library).</li>
+        <li>Designed the editor UX: glass dock, zoom-to-element editing and gentle, visible motion for every style change.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3><a href="https://xayna.dev">xayna.dev</a> <small>· portfolio</small></h3></div>
+      <p class="sub">HTML, CSS, JavaScript, Cloudflare</p>
+      <ul>
+        <li>Designed and deployed my portfolio with a light/dark theme, responsive layout and custom domain on Cloudflare.</li>
+        <li>Prototyped several interactive directions (WebGL-style water, 3D cube, pixel scenes) before shipping a minimal version.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Mythirium <small>· interactive 3D portfolio cube</small></h3></div>
+      <p class="sub">Vanilla HTML/CSS/JS</p>
+      <ul>
+        <li>Built a rotating 3D cube whose four faces expand into glass drawers, with no frameworks.</li>
+        <li>Applied a shared glass design system across every face, with a light/dark toggle.</li>
+      </ul>
+    </div>
+
+    <h4>Applied AI/ML</h4>
+    <div class="item">
+      <div class="top"><h3>Breeze (EmoLens) <small>· emotion-aware intent classifier</small></h3></div>
+      <p class="sub">Botpress, Python, Flask, Groq / LLaMA 3</p>
+      <ul>
+        <li><b>v1 · AI course:</b> Built Breeze as the AI companion inside ShimmerOS on Botpress, grounded in a 96-page knowledge base I wrote covering its world, response modes, tone shifting and wellness guidelines.</li>
+        <li><b>v2 · ML course:</b> Rebuilt it as an emotion-aware intent classifier on a ~100k-sample custom dataset, made after GoEmotions labelled distress as joy. Trained and compared 6 models across 4 classes (RANT, STRUGGLE, ASK, NOISE).</li>
+        <li>Added a deterministic safety-net layer on top of the model and an LLM backend via Groq, with a custom PictoChat-style UI.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3><a href="https://xaynakive.github.io/purrsona">PurrSona</a> <small>· in-browser ML personality engine</small></h3></div>
+      <p class="sub">ONNX, JavaScript</p>
+      <ul><li>Ran a gradient-boosting model fully client-side through ONNX: no server, no data leaves the browser.</li></ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Ocean <small>· knowledge-backed AI assistant</small></h3><span class="when">In progress</span></div>
+      <ul><li>Designing a deterministic assistant that answers only from its own knowledge base and connects my products and sites.</li></ul>
+    </div>
+
+    <h4>Software engineering &amp; systems</h4>
+    <div class="item">
+      <div class="top"><h3>MeowTM <small>· ATM interface demo</small></h3></div>
+      <p class="sub">Assembly x86</p>
+      <ul><li>Turned a class assembly project into an interactive banking-terminal demo with card-insert animation, keypad flow and cash dispensing.</li></ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>CatCompiler <small>· compiler for CatLang</small></h3></div>
+      <p class="sub">Compiler Construction</p>
+      <ul><li>Designed a small cat-themed programming language and built its compiler, with a mobile-friendly web interface.</li></ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Security Learning Journal <small>· Hash Fellowship</small></h3></div>
+      <p class="sub">Python, Flask, SQLite</p>
+      <ul><li>Built a web app for logging security lab work, shipped through weekly reviewed pull requests with CI checks.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="leadership">
+  <h2>Leadership &amp; community</h2>
+  <div>
+    <div class="item">
+      <div class="top"><h3>Founder <small>· CS Network</small></h3><span class="when">Jun 2024 – Present</span></div>
+      <ul><li>Founded a peer-learning tech community at my university that grew to 500+ members and still runs.</li></ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>President &amp; Chair <small>· ACM Student Chapter, LGU</small></h3><span class="when">Sep 2026 – Present</span></div>
+      <ul>
+        <li>Pitched and revived the university's ACM chapter and got it approved.</li>
+        <li>Led operations and recruitment, overseeing chapter activities and making key decisions.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Technical Co-Head <small>· IEEE Student Branch, LGU</small></h3></div>
+      <ul><li>Co-led the branch's technical side.</li></ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Campus Lead &amp; Founding Member <small>· Cyberster</small></h3><span class="when">Sep 2025 – Mar 2026</span></div>
+      <ul>
+        <li>Completed Cyberster's Batch 1 cybersecurity programme as a founding community member, then led its campus chapter at LGU.</li>
+        <li>Contributed technical documentation, media and frontend work, later moved into internal management.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="volunteering">
+  <h2>Volunteering</h2>
+  <div>
+    <div class="item">
+      <div class="top"><h3>Organizing Team <small>· Cyberfest 2026, Tech Hierarchy</small></h3><span class="when">2026</span></div>
+      <ul><li>Core organizer for Cyberfest 2026.</li></ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Creative &amp; Media Team <small>· Tech Hierarchy</small></h3><span class="when">2026</span></div>
+      <ul><li>Designed and batch-generated participant certificates.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div>
+    <div class="skillrow"><b>Languages</b><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>SQL</span><span>Assembly x86</span></div></div>
+    <div class="skillrow"><b>Frontend</b><div class="chips"><span>Responsive design</span><span>CSS animation</span><span>GSAP</span><span>Canvas</span><span>SVG</span><span>Design systems</span></div></div>
+    <div class="skillrow"><b>Backend &amp; cloud</b><div class="chips"><span>Flask</span><span>SQLite</span><span>REST APIs</span><span>AWS (S3, RDS, IAM, CloudWatch)</span></div></div>
+    <div class="skillrow"><b>AI/ML</b><div class="chips"><span>NLP</span><span>Text classification</span><span>Dataset building</span><span>ONNX</span><span>LLM integration</span><span>AI response testing</span></div></div>
+    <div class="skillrow"><b>Tools</b><div class="chips"><span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>Cloudflare</span><span>npm</span><span>Google Colab</span></div></div>
+    <div class="skillrow"><b>Design</b><div class="chips"><span>UI/UX</span><span>Product design</span><span>Visual identity</span><span>Presentation design</span><span>Illustration</span></div></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div>
+    <div class="item">
+      <div class="top"><h3>BS Computer Science <small>· Lahore Garrison University, Lahore</small></h3><span class="when">Oct 2023 – Jun 2027</span></div>
+      <p class="sub">CGPA 3.43 / 4.00 · Spring 2026 SGPA 3.78</p>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div>
+    <ul class="plain">
+      <li><b>ISC2 Certified in Cybersecurity (CC)</b> <span class="sub">· Oct 2026</span></li>
+      <li><b>Claude 101</b> <span class="sub">· Anthropic</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <span>xayna · creative technologist ✿</span>
+  <a class="dl" href="xayna-cv.pdf" download>Download CV (PDF)</a>
+</footer>
+</main>
+</body>
+</html>
