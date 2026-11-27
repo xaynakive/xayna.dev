@@ -330,3 +330,8 @@ footer.sign{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
 /* selection: only text lights up, never the empty space around rows */
 .work li, .row, .top, .org, .now li, .facts li, .contact, .contact a, .contact .soon, .moodcard .row, .stack, .pola{ -webkit-user-select:none; user-select:none; }
 .name, .kind, .desc, .org a, .org .plain, .where, .now li span, .now li div, .facts b, .facts div, .contact a > *, .moodcard b, .moodcard span{ -webkit-user-select:text; user-select:text; }
+
+/* Safari paints the empty gaps between selected blocks with the block's own ::selection colour.
+   Make block containers select transparent; text keeps the accent highlight. */
+html::selection, body::selection, main::selection, div::selection, section::selection, ul::selection, li::selection, figure::selection{ background:transparent; }
+.now li div::selection, .facts li div::selection, .desc::selection, .intro p::selection, .about p::selection, .moodcard p::selection, .cv li::selection, .cv p::selection, .summary::selection{ background:var(--accent-soft); color:var(--ink); }
