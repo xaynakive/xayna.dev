@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xayna’s About Me</title>
+<meta name="description" content="About xayna: design engineer, cat person, golden-hour enthusiast.">
+<meta name="theme-color" content="#F6FAFE" id="tc">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>
+(function(){try{var r=document.documentElement,t=localStorage.getItem('theme'),a=localStorage.getItem('accent');
+if(t==='light'||t==='dark')r.setAttribute('data-theme',t);
+if(a&&a!=='ocean'&&a!=='midnight')r.setAttribute('data-accent',a);
+var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!=='default')r.setAttribute('data-look',l);}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700;800&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="../" aria-label="xayna, home">xayna</a>
+    <div class="bar">
+      <nav class="links" aria-label="Sections"><a href="../#work">Work</a><a href="../#experience">Experience</a><a href="../about/" aria-current="page">About</a><a href="../cv/">CV</a><a href="../#contact">Contact</a></nav>
+      <div class="pal">
+        <button class="icon paint" id="paint" type="button" aria-label="Accents and themes" aria-haspopup="true" aria-expanded="false"><span class="dot"></span></button>
+        <div class="palette" role="menu" aria-label="Appearance"><div class="titlebar"><span class="lights"><button class="light red" type="button" aria-label="Close"></button><span class="light yellow"></span><span class="light green"></span></span><span class="wtitle">Appearance</span></div><div class="wbody"><p class="lbl">Accent</p><div class="dots"><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Ocean accent" title="Ocean" data-accent="ocean"><i style="background:#4A90C8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Rose accent" title="Rose" data-accent="rose"><i style="background:#F0A9BE"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Lilac accent" title="Lilac" data-accent="lilac"><i style="background:#BBA6EC"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Stars accent" title="Stars" data-accent="stars"><i style="background:#E8D7B8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Golden Hour accent" title="Golden Hour" data-accent="golden"><i style="background:#F2A54C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Forest accent" title="Forest" data-accent="forest"><i style="background:#4F9C6C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sky accent" title="Sky" data-accent="sky"><i style="background:#87CEEB"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sage accent" title="Sage" data-accent="sage"><i style="background:#9CAF88"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Coral accent" title="Coral" data-accent="coral"><i style="background:#FF8A7A"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Periwinkle accent" title="Periwinkle" data-accent="periwinkle"><i style="background:#8B8FD9"></i></button></div><p class="lbl">Theme</p><div class="looks"><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="default"><span class="thumb" style="background:linear-gradient(160deg,#E3EEF8,#F7FAFD);--f:#1D1D1F"><i></i><i></i><i></i></span><b>Default</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="midnight"><span class="thumb" style="background:linear-gradient(160deg,#2E3849,#1B212B);--f:#F2EFE9"><i></i><i></i><i></i></span><b>Midnight</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="lavender"><span class="thumb" style="background:linear-gradient(160deg,#CBCDF7,#F3F3FE);--f:#28284A"><i></i><i></i><i></i></span><b>Lavender</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="rose"><span class="thumb" style="background:linear-gradient(160deg,#FFC1CC,#FFF0F2);--f:#4A0F17"><i></i><i></i><i></i></span><b>Rose</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="blush"><span class="thumb" style="background:linear-gradient(160deg,#FFD6E0,#FFF7F9);--f:#4B2830"><i></i><i></i><i></i></span><b>Blush</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="pearl"><span class="thumb" style="background:linear-gradient(160deg,#E4E4F4,#FFFFFF);--f:#26263F"><i></i><i></i><i></i></span><b>Pearl</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sky"><span class="thumb" style="background:linear-gradient(160deg,#BDE4FF,#F0FAFF);--f:#133247"><i></i><i></i><i></i></span><b>Sky</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sage"><span class="thumb" style="background:linear-gradient(160deg,#CFE1BE,#F5F9F0);--f:#26331F"><i></i><i></i><i></i></span><b>Sage</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="void"><span class="thumb" style="background:linear-gradient(160deg,#0b3d2a,#000000);--f:#00FF9F"><i></i><i></i><i></i></span><b>Void</b></button></div></div></div>
+      </div>
+      <button class="icon theme" id="mode" type="button" aria-label="Switch mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+      <button class="icon menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+    </div>
+  </header>
+</div>
+<div class="sheet" id="sheet" aria-hidden="true"><nav aria-label="Menu"><a href="../#work"><b>Work</b><small>Things I've made</small><i aria-hidden="true">→</i></a><a href="../#experience"><b>Experience</b><small>Where I've worked</small><i aria-hidden="true">→</i></a><a href="../about/"><b>About</b><small>Me, as me</small><i aria-hidden="true">→</i></a><a href="../cv/"><b>CV</b><small>One page</small><i aria-hidden="true">→</i></a><a href="../#contact"><b>Contact</b><small>Say hello</small><i aria-hidden="true">→</i></a></nav><div class="foot"><p>Say hello at <a href="mailto:work@xayna.dev">work@xayna.dev</a></p></div></div>
+
+<div class="wrap">
+  <main>
+    <div class="intro">
+      <h1>about</h1>
+      <p>Hi, I’m xayna.</p>
+      <p>The work lives on the home page. This one is just me.</p>
+      <div class="moodcard">
+        <div class="row"><span>Mood</span><b>beautifully contradictory</b></div>
+        <p>Wildcarding my way through life.<br>Making things for the life I haven’t lived yet.</p>
+      </div>
+    </div>
+
+    <div class="stackwrap">
+      <div class="stack" role="group" aria-label="Photos. Tap to see the next one.">
+      <figure class="pola">
+        <div class="ph"><img src="photos/me.jpg" alt="me"></div>
+        <figcaption>me</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/skies.jpg" alt="i believe in skies"></div>
+        <figcaption>i believe in skies</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/cats.jpg" alt="cats, always"></div>
+        <figcaption>cats, always</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/projects.jpg" alt="things i made at 2am"></div>
+        <figcaption>things i made at 2am</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/rainbow.jpg" alt="double rainbow days"></div>
+        <figcaption>double rainbow days</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/flowers.jpg" alt="little suns"></div>
+        <figcaption>little suns</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/flower.jpg" alt="just one is enough"></div>
+        <figcaption>just one is enough</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/joy.jpg" alt="a garden you tend daily"></div>
+        <figcaption>a garden you tend daily</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/room.jpg" alt="Oct 26, 2024"></div>
+        <figcaption>Oct 26, 2024</figcaption>
+      </figure>
+      <figure class="pola">
+        <div class="ph"><img src="photos/golden.jpg" alt="how golden hour feels"></div>
+        <figcaption>how golden hour feels</figcaption>
+      </figure>
+      </div>
+      <p class="hint">Tap the photo to shuffle <button id="next" type="button">Next photo →</button></p>
+    </div>
+
+    <section class="about" aria-labelledby="me-h">
+      <h2 id="me-h">A bit about me</h2>
+      <p>I’m a bit of a paradox. I love darkness and pastels in equal amounts, quiet gardens and loud ideas, and I collect little fragments of everything: photos, colours, songs, skies.</p>
+      <p>If there’s a cat nearby, I’ve already seen it. If it’s golden hour, I’m probably staring out of a window. And if there’s a new tech tool or product in town, give me one evening and I’ll know everything about it.</p>
+    </section>
+
+    <section aria-labelledby="know-h">
+      <h2 id="know-h">Get to know me</h2>
+      <ul class="facts">
+        <li><b>Cats</b><div>I love cats, endlessly. My build: ragdoll hardware, orange cat software, a few patches from tuxedo.</div></li>
+        <li><b>Music</b><div>Hate Me by French Police, on repeat. Always.</div></li>
+        <li><b>Light</b><div>Golden hour is my favourite time of day. My life kind of runs on it.</div></li>
+        <li><b>Places</b><div>Rose and tulip gardens, and anywhere near the ocean.</div></li>
+        <li><b>Notes</b><div>I write everything by hand first. Every list, every idea.</div></li>
+        <li><b>Pinterest</b><div>I’ve been saving cat pictures there since I was 10. I’m 21 now. No regrets.</div></li>
+        <li><b>New tech</b><div>A new tool or product drops and I’m all over it, reading every detail by midnight.</div></li>
+        <li><b>Comfort</b><div>Nuggets and a mint margarita.</div></li>
+        <li><b>Someday</b><div>Switzerland, and a quiet life with cats.</div></li>
+      </ul>
+    </section>
+
+    <section aria-label="Motto">
+      <p class="motto">life’s uncertain, but that’s what makes it beautiful. never give up, and always be kind.</p>
+    </section>
+  </main>
+  <footer class="sign"><span>Signed with static &amp; sincerity, xayna</span><img class="dancer" src="../assets/cat.webp" alt="" width="87" height="51"></footer>
+</div>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

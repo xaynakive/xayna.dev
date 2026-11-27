@@ -1,90 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xayna · CV</title>
-<meta name="description" content="xayna — design engineer, software engineer, applied AI/ML, frontend.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xayna’s CV</title>
+<meta name="description" content="xayna: design engineer, software engineer, applied AI/ML, frontend.">
+<meta name="theme-color" content="#F6FAFE" id="tc">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>
+(function(){try{var r=document.documentElement,t=localStorage.getItem('theme'),a=localStorage.getItem('accent');
+if(t==='light'||t==='dark')r.setAttribute('data-theme',t);
+if(a&&a!=='ocean'&&a!=='midnight')r.setAttribute('data-accent',a);
+var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!=='default')r.setAttribute('data-look',l);}catch(e){}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE: calm, editorial, quietly confident — a CV a founder reads in 30 seconds.
-   IDEA: a well-set index card; one line per thing, place and year on the right.
-   PICTURE: the name block + a live availability strip.
-   COLOUR and TYPE: icy white / Apple black, iPhone-blue accent; Outfit headings, Inter body.
-   LAYOUT: one column, sections with hanging labels on wide screens. */
-:root{color-scheme:light dark;
-  --bg:light-dark(#f7fafc,#000);--ink:light-dark(#111418,#f2f3f5);--mute:light-dark(#5b6470,#9aa1ab);
-  --line:light-dark(#e3e8ee,#1f2125);--accent:light-dark(#3a6ea5,#8fb8e3);--chip:light-dark(#eef3f8,#15181c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;transition:text-decoration-color .2s}
-a:hover{text-decoration-color:var(--accent)}
-.wrap{max-width:880px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,18px) 64px}
-header{display:grid;gap:16px;padding-bottom:28px;border-bottom:1px solid var(--line)}
-.headtop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-h1{font:600 clamp(40px,7vw,56px)/1.02 Outfit,sans-serif;letter-spacing:-.02em;margin:0}
-.dl{display:inline-flex;align-items:center;gap:8px;font:500 15px Inter,sans-serif;background:var(--ink);color:var(--bg);text-decoration:none;border-radius:999px;padding:11px 20px;min-height:44px}
-.dl:hover{opacity:.86}
-.role{font:500 19px/1.4 Outfit,sans-serif;margin:0}
-.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--mute);font-size:15px}
-.meta a{color:var(--ink)}
-.now{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
-.dot{width:8px;height:8px;border-radius:50%;background:#34c759;animation:pulse 2.4s infinite;flex:none}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,199,89,.5)}70%{box-shadow:0 0 0 8px rgba(52,199,89,0)}100%{box-shadow:0 0 0 0 rgba(52,199,89,0)}}
-@media(prefers-reduced-motion:reduce){.dot{animation:none}}
-.summary{font-size:17px;max-width:66ch;margin:28px 0 0}
-section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 32px;padding:32px 0;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:0}
-h2{font:500 15px/1.6 Outfit,sans-serif;color:var(--mute);margin:0;padding-top:2px}
-h4{font:500 13px/1.4 Inter,sans-serif;color:var(--accent);margin:26px 0 12px}h4:first-child{margin-top:2px}
-.item{margin-bottom:22px}.item:last-child{margin-bottom:0}
-.top{display:flex;justify-content:space-between;gap:4px 16px;align-items:baseline;flex-wrap:wrap}
-h3{font:600 17px/1.35 Outfit,sans-serif;margin:0}
-h3 small{font:400 15px Inter,sans-serif;color:var(--mute)}
-.when{font-size:14px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
-.where{color:var(--accent)}
-.sub{margin:2px 0 0;font-size:14px;color:var(--mute)}
-.item p{margin:4px 0 0}
-ul{margin:6px 0 0;padding-left:18px}li{margin:3px 0}li::marker{color:var(--accent)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
-.skillrow{margin-bottom:14px}.skillrow:last-child{margin-bottom:0}.skillrow b{display:block;font:500 14px Outfit,sans-serif;color:var(--mute);margin-bottom:6px}
-.plain{list-style:none;padding:0;margin:0}
-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:var(--mute);font-size:14px;padding-top:28px;border-top:1px solid var(--line)}
-a:focus-visible,.dl:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media(max-width:640px){section{grid-template-columns:1fr;gap:14px}.when{text-align:left}}
-@media print{
-  :root{color-scheme:light}body{background:#fff;font-size:12px}
-  .wrap{padding:0;max-width:none}.now,.dl,footer{display:none}
-  section{padding:14px 0;grid-template-columns:110px 1fr}
-  h1{font-size:32px}.summary{font-size:13px;margin-top:12px}header{padding-bottom:12px}
-  .item{margin-bottom:10px;break-inside:avoid}a{text-decoration:none}@page{margin:14mm}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700;800&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main class="wrap">
+<div class="wrap">
+  <header>
+    <a class="logo" href="../" aria-label="xayna, home">xayna</a>
+    <div class="bar">
+      <nav class="links" aria-label="Sections"><a href="../#work">Work</a><a href="../#experience">Experience</a><a href="../about/">About</a><a href="../cv/" aria-current="page">CV</a><a href="../#contact">Contact</a></nav>
+      <div class="pal">
+        <button class="icon paint" id="paint" type="button" aria-label="Accents and themes" aria-haspopup="true" aria-expanded="false"><span class="dot"></span></button>
+        <div class="palette" role="menu" aria-label="Appearance"><div class="titlebar"><span class="lights"><button class="light red" type="button" aria-label="Close"></button><span class="light yellow"></span><span class="light green"></span></span><span class="wtitle">Appearance</span></div><div class="wbody"><p class="lbl">Accent</p><div class="dots"><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Ocean accent" title="Ocean" data-accent="ocean"><i style="background:#4A90C8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Rose accent" title="Rose" data-accent="rose"><i style="background:#F0A9BE"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Lilac accent" title="Lilac" data-accent="lilac"><i style="background:#BBA6EC"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Stars accent" title="Stars" data-accent="stars"><i style="background:#E8D7B8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Golden Hour accent" title="Golden Hour" data-accent="golden"><i style="background:#F2A54C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Forest accent" title="Forest" data-accent="forest"><i style="background:#4F9C6C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sky accent" title="Sky" data-accent="sky"><i style="background:#87CEEB"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sage accent" title="Sage" data-accent="sage"><i style="background:#9CAF88"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Coral accent" title="Coral" data-accent="coral"><i style="background:#FF8A7A"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Periwinkle accent" title="Periwinkle" data-accent="periwinkle"><i style="background:#8B8FD9"></i></button></div><p class="lbl">Theme</p><div class="looks"><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="default"><span class="thumb" style="background:linear-gradient(160deg,#E3EEF8,#F7FAFD);--f:#1D1D1F"><i></i><i></i><i></i></span><b>Default</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="midnight"><span class="thumb" style="background:linear-gradient(160deg,#2E3849,#1B212B);--f:#F2EFE9"><i></i><i></i><i></i></span><b>Midnight</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="lavender"><span class="thumb" style="background:linear-gradient(160deg,#CBCDF7,#F3F3FE);--f:#28284A"><i></i><i></i><i></i></span><b>Lavender</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="rose"><span class="thumb" style="background:linear-gradient(160deg,#FFC1CC,#FFF0F2);--f:#4A0F17"><i></i><i></i><i></i></span><b>Rose</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="blush"><span class="thumb" style="background:linear-gradient(160deg,#FFD6E0,#FFF7F9);--f:#4B2830"><i></i><i></i><i></i></span><b>Blush</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="pearl"><span class="thumb" style="background:linear-gradient(160deg,#E4E4F4,#FFFFFF);--f:#26263F"><i></i><i></i><i></i></span><b>Pearl</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sky"><span class="thumb" style="background:linear-gradient(160deg,#BDE4FF,#F0FAFF);--f:#133247"><i></i><i></i><i></i></span><b>Sky</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sage"><span class="thumb" style="background:linear-gradient(160deg,#CFE1BE,#F5F9F0);--f:#26331F"><i></i><i></i><i></i></span><b>Sage</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="void"><span class="thumb" style="background:linear-gradient(160deg,#0b3d2a,#000000);--f:#00FF9F"><i></i><i></i><i></i></span><b>Void</b></button></div></div></div>
+      </div>
+      <button class="icon theme" id="mode" type="button" aria-label="Switch mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+      <button class="icon menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+    </div>
+  </header>
+</div>
+<div class="sheet" id="sheet" aria-hidden="true"><nav aria-label="Menu"><a href="../#work"><b>Work</b><small>Things I've made</small><i aria-hidden="true">→</i></a><a href="../#experience"><b>Experience</b><small>Where I've worked</small><i aria-hidden="true">→</i></a><a href="../about/"><b>About</b><small>Me, as me</small><i aria-hidden="true">→</i></a><a href="../cv/"><b>CV</b><small>One page</small><i aria-hidden="true">→</i></a><a href="../#contact"><b>Contact</b><small>Say hello</small><i aria-hidden="true">→</i></a></nav><div class="foot"><p>Say hello at <a href="mailto:work@xayna.dev">work@xayna.dev</a></p></div></div>
 
-<header>
-  <div class="headtop">
-    <h1>xayna</h1>
-    <a class="dl" href="xayna-cv.pdf" download>Download CV (PDF)</a>
-  </div>
-  <p class="role">Design Engineer · Software Engineer · Applied AI/ML · Frontend</p>
-  <div class="meta">
-    <span>Lahore, Pakistan</span>
-    <a href="mailto:work@xayna.dev">work@xayna.dev</a>
-    <a href="https://xayna.dev">xayna.dev</a>
-    <a href="https://github.com/xaynakive">github.com/xaynakive</a>
-    <a href="https://www.linkedin.com/in/xayna">linkedin.com/in/xayna</a>
-  </div>
-  <div class="now"><span class="dot" aria-hidden="true"></span>Open to remote now · relocation from fall 2028</div>
-</header>
-
-<p class="summary">Design engineer with 7+ years of building for the web, from hand-coded Neocities pages to animated, interactive interfaces. I design every pixel and write the code that makes it move, with a background in applied ML and security.</p>
+<div class="wrap" style="width:min(860px,100%)">
+  <main class="cv">
+    <div class="cvhead">
+      <div class="cvtop">
+        <h1>xayna</h1>
+        <a class="dl" href="xayna-cv.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="role">Design Engineer · Software Engineer · Applied AI/ML · Frontend</p>
+      <div class="meta">
+        <span>Lahore, Pakistan</span>
+        <a href="mailto:work@xayna.dev">work@xayna.dev</a>
+        <a href="https://www.linkedin.com/in/xayna" target="_blank" rel="noopener">linkedin.com/in/xayna</a>
+        <a href="https://github.com/xaynakive" target="_blank" rel="noopener">github.com/xaynakive</a>
+      </div>
+      <div class="status"><span class="live" aria-hidden="true"></span>Open to remote now · relocation from fall 2028</div>
+      <a class="dl mdl" href="xayna-cv.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+      <p class="summary">Design engineer with 7+ years of building for the web, from hand-coded Neocities pages to animated, interactive interfaces. I design every pixel and write the code that makes it move, with a background in applied ML and security.</p>
+    </div>
 
 <section id="experience">
   <h2>Experience</h2>
@@ -147,7 +120,7 @@ a:focus-visible,.dl:focus-visible{outline:2px solid var(--accent);outline-offset
       </ul>
     </div>
     <div class="item">
-      <div class="top"><h3><a href="https://xayna.dev">xayna.dev</a> <small>· portfolio</small></h3></div>
+      <div class="top"><h3><a href="../">xayna.dev</a> <small>· portfolio</small></h3></div>
       <p class="sub">HTML, CSS, JavaScript, Cloudflare</p>
       <ul>
         <li>Designed and deployed my portfolio with a light/dark theme, responsive layout and custom domain on Cloudflare.</li>
@@ -276,10 +249,10 @@ a:focus-visible,.dl:focus-visible{outline:2px solid var(--accent);outline-offset
   </div>
 </section>
 
-<footer>
-  <span>xayna · creative technologist ✿</span>
-  <a class="dl" href="xayna-cv.pdf" download>Download CV (PDF)</a>
-</footer>
-</main>
+  </main>
+  <footer class="cvfoot"><span>xayna · creative technologist ✿</span><a class="dl" href="xayna-cv.pdf" download>Download PDF <span aria-hidden="true">↓</span></a></footer>
+</div>
+
+<script src="../assets/site.js"></script>
 </body>
 </html>
