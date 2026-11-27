@@ -32,7 +32,14 @@
     save(key, val); mark(); labelMode(); paintMeta();
   };
   accentBtns.forEach(s => s.addEventListener('click', e => { e.stopPropagation(); pick('data-accent', s.dataset.accent, 'ocean', 'accent'); }));
-  lookBtns.forEach(s => s.addEventListener('click', e => { e.stopPropagation(); pick('data-look', s.dataset.look, 'default', 'look'); }));
+  // each theme comes with a matching accent; people can still pick another afterwards
+  const pairs = { midnight:'stars', lavender:'periwinkle', rose:'rose', blush:'rose', pearl:'lilac', sky:'sky', sage:'sage', void:'forest' };
+  lookBtns.forEach(s => s.addEventListener('click', e => {
+    e.stopPropagation();
+    const look = s.dataset.look;
+    pick('data-look', look, 'default', 'look');
+    if (pairs[look]) pick('data-accent', pairs[look], 'ocean', 'accent');
+  }));
   if (pal) {
     paintBtn.addEventListener('click', e => {
       e.stopPropagation();

@@ -213,7 +213,7 @@ footer{ padding:48px 0 64px; color:var(--soft); font-size:14px; border-top:1px s
 
 /* ---------- about: a stack of wide polaroids ---------- */
 .stackwrap{ padding:8px 0 56px; }
-.stack{ display:grid; width:min(560px,100%); margin:0 auto 34px; cursor:pointer; touch-action:manipulation; }
+.stack{ display:grid; width:min(440px,100%); margin:0 auto 34px; cursor:pointer; touch-action:manipulation; }
 .pola{ grid-area:1/1; position:relative; margin:0; padding:12px 12px 0; background:#FDFCF9; border-radius:4px;
   box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 30px -14px rgba(0,0,0,.35);
   transform:translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg)); transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .35s ease; }
@@ -221,6 +221,7 @@ footer{ padding:48px 0 64px; color:var(--soft); font-size:14px; border-top:1px s
   background:linear-gradient(160deg,color-mix(in srgb,var(--a-l) 22%,#fff),color-mix(in srgb,var(--a-l) 48%,#f3e9dc)); }
 .pola .ph img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
 .pola figcaption{ height:64px; display:grid; place-items:center; font:400 clamp(24px,6vw,32px)/1 var(--script); color:#2B2B2E; }
+.pola figcaption small{ font-size:.78em; }
 .pola.deep{ opacity:0; }
 .pola.out{ transform:translate(115%,-6%) rotate(14deg); opacity:0; }
 .hint{ margin:14px 0 0; text-align:center; font-size:13px; color:var(--soft); }
@@ -325,3 +326,7 @@ footer.sign{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
 .moodcard .row b{ font:500 14px var(--body); color:var(--ink); opacity:.78; }
 .moodcard p{ margin:0!important; font-size:15px!important; color:var(--text)!important; line-height:1.7; }
 
+
+/* selection: only text lights up, never the empty space around rows */
+.work li, .row, .top, .org, .now li, .facts li, .contact, .contact a, .contact .soon, .moodcard .row, .stack, .pola{ -webkit-user-select:none; user-select:none; }
+.name, .kind, .desc, .org a, .org .plain, .where, .now li span, .now li div, .facts b, .facts div, .contact a > *, .moodcard b, .moodcard span{ -webkit-user-select:text; user-select:text; }
