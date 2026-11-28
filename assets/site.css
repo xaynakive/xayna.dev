@@ -6,40 +6,40 @@
    data-accent = the colour (ocean, rose, lilac, stars, golden, forest, sky, sage, coral, periwinkle)
    data-look   = the whole page (default, midnight, and ShimmerOS looks: lavender, rose, blush, pearl, sky, sage, void)
    data-theme  = light / dark mode (midnight is always night)
-   per accent: sw = swatch, a-l / a-d = accent in light / dark, t-l / t-d = default page tint in light / dark */
+   per accent: sw = swatch, a-l / a-d = accent in light / dark. Accents only ever change the accent colour; backgrounds belong to looks. */
 :root{
-  --sw:#4A90C8; --a-l:#2A6CA3; --a-d:#9CC7EC; --t-l:#F2F8FD; --t-d:#03070B;
+  --sw:#4A90C8; --a-l:#2A6CA3; --a-d:#9CC7EC;
   --head:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --script:"Sacramento",cursive;
 }
-:root[data-accent="rose"]      { --sw:#F0A9BE; --a-l:#C2456E; --a-d:#F7B8CB; --t-l:#FFF3F6; --t-d:#0C0507; }
-:root[data-accent="lilac"]     { --sw:#BBA6EC; --a-l:#7652C4; --a-d:#CDBBF5; --t-l:#F8F4FF; --t-d:#07050C; }
-:root[data-accent="stars"]     { --sw:#E8D7B8; --a-l:#8A6833; --a-d:#EFDFC2; --t-l:#FBF7EF; --t-d:#090805; }
-:root[data-accent="golden"]    { --sw:#F2A54C; --a-l:#B05E16; --a-d:#F8C07E; --t-l:#FFF5E8; --t-d:#0C0703; }
-:root[data-accent="forest"]    { --sw:#4F9C6C; --a-l:#2E7347; --a-d:#A9D8B8; --t-l:#F1F8F3; --t-d:#030805; }
-:root[data-accent="sky"]       { --sw:#87CEEB; --a-l:#1F7AA6; --a-d:#A4D9F5; --t-l:#F0FAFE; --t-d:#03090C; }
-:root[data-accent="sage"]      { --sw:#9CAF88; --a-l:#566C43; --a-d:#C3D4B3; --t-l:#F5F8F1; --t-d:#060805; }
-:root[data-accent="coral"]     { --sw:#FF8A7A; --a-l:#C2483A; --a-d:#FFB2A7; --t-l:#FFF4F2; --t-d:#0C0504; }
-:root[data-accent="periwinkle"]{ --sw:#8B8FD9; --a-l:#5357B0; --a-d:#B8BAF1; --t-l:#F4F4FD; --t-d:#05050C; }
+:root[data-accent="rose"]      { --sw:#F0A9BE; --a-l:#C2456E; --a-d:#F7B8CB; }
+:root[data-accent="lilac"]     { --sw:#BBA6EC; --a-l:#7652C4; --a-d:#CDBBF5; }
+:root[data-accent="stars"]     { --sw:#E8D7B8; --a-l:#8A6833; --a-d:#EFDFC2; }
+:root[data-accent="golden"]    { --sw:#F2A54C; --a-l:#B05E16; --a-d:#F8C07E; }
+:root[data-accent="forest"]    { --sw:#4F9C6C; --a-l:#2E7347; --a-d:#A9D8B8; }
+:root[data-accent="sky"]       { --sw:#87CEEB; --a-l:#1F7AA6; --a-d:#A4D9F5; }
+:root[data-accent="sage"]      { --sw:#9CAF88; --a-l:#566C43; --a-d:#C3D4B3; }
+:root[data-accent="coral"]     { --sw:#FF8A7A; --a-l:#C2483A; --a-d:#FFB2A7; }
+:root[data-accent="periwinkle"]{ --sw:#8B8FD9; --a-l:#5357B0; --a-d:#B8BAF1; }
 
-/* the default look: the page takes a whisper of the accent */
+/* the default look: plain neutral page, the accent only colours accents */
 :root{
-  --bg:var(--t-l); --bg2:var(--bg); --ink:#1D1D1F; --text:#55606B; --soft:#6B7783;
+  --bg:#FBFBFD; --bg2:var(--bg); --ink:#1D1D1F; --text:#55606B; --soft:#6B7783;
   --accent:var(--a-l); --sun:none; --moon:block; color-scheme:light;
-  --line:color-mix(in srgb,var(--accent) 15%,var(--bg));
-  --tile:color-mix(in srgb,var(--accent) 7%,var(--bg));
-  --hover:color-mix(in srgb,var(--accent) 10%,var(--bg));
+  --line:color-mix(in srgb,var(--ink) 11%,var(--bg));
+  --tile:color-mix(in srgb,var(--ink) 4%,var(--bg));
+  --hover:color-mix(in srgb,var(--ink) 7%,var(--bg));
   --accent-soft:color-mix(in srgb,var(--accent) 18%,var(--bg));
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:var(--t-d); --ink:#F5F5F7; --text:#A6A6AB; --soft:#88888E;
+    --bg:#0A0A0C; --ink:#F5F5F7; --text:#A6A6AB; --soft:#88888E;
     --accent:var(--a-d); --sun:block; --moon:none; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:var(--t-d); --ink:#F5F5F7; --text:#A6A6AB; --soft:#88888E;
+  --bg:#0A0A0C; --ink:#F5F5F7; --text:#A6A6AB; --soft:#88888E;
   --accent:var(--a-d); --sun:block; --moon:none; color-scheme:dark;
 }
 
@@ -466,4 +466,34 @@ html{ scroll-padding-top:84px; }
   nav.links{ font-size:15px; }
   .logo{ font-size:21px; }
   footer{ font-size:15px; }
+}
+
+/* profile picture: one for light mode, one for dark */
+.pfp .pl{ display:var(--moon); }
+.pfp .pd{ display:var(--sun); }
+:root[data-look="midnight"] .pfp .pl{ display:none; }
+:root[data-look="midnight"] .pfp .pd{ display:block; }
+/* light/dark "me" polaroid */
+.pola .ph img.pl{ display:var(--moon); }
+.pola .ph img.pd{ display:var(--sun); }
+:root[data-look="midnight"] .pola .ph img.pl{ display:none; }
+:root[data-look="midnight"] .pola .ph img.pd{ display:block; }
+/* cv: detail button beside Download PDF on desktop, below it on phone */
+.cvbtns{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.cvbtns .detail-btn{ margin-top:0; min-height:44px; }
+@media (max-width:640px){
+  .cvhead{ display:flex; flex-direction:column; }
+  .cvtop, .cvbtns{ display:contents; }
+  .cvhead h1{ order:0; } .cvhead .role{ order:1; } .cvhead .meta{ order:2; } .cvhead .status{ order:3; }
+  .cvhead .mdl{ order:4; } .cvhead .detail-btn{ order:5; margin-top:10px; } .cvhead .summary{ order:6; }
+}
+/* desktop: slimmer banner, calmer experience/work text */
+@media (min-width:900px){
+  .banner{ aspect-ratio:3.5/1; }
+  .name, .exp .name{ font-size:17px; }
+  .desc, .proj{ font-size:15.5px; }
+  .kind{ font-size:13px; }
+  .org{ font-size:14px; }
+  .org .where{ font-size:12.5px; }
+  .chip{ font-size:12.5px; }
 }
