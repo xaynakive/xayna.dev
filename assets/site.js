@@ -107,5 +107,68 @@
     if (nb) nb.addEventListener('click', next);
   }
 
+  /* volunteering fold: slide open and closed instead of snapping */
+  document.querySelectorAll('details.fold').forEach(d => {
+    const sum = d.querySelector('summary');
+    const body = d.querySelector('.foldbody');
+    sum.addEventListener('click', e => {
+      e.preventDefault();
+      if (d.classList.contains('is-open')) {
+        d.classList.remove('is-open');
+        const done = () => { d.open = false; body.removeEventListener('transitionend', done); };
+        body.addEventListener('transitionend', done);
+        setTimeout(done, 600);
+      } else {
+        d.open = true;
+        requestAnimationFrame(() => requestAnimationFrame(() => d.classList.add('is-open')));
+      }
+    });
+  });
+
+  /* cv: one line per role with its own "see more", plus one button that opens or closes them all (#detailed opens all) */
+  const cvItems = [];
+  const detailBtn = document.getElementById('detail');
+  const syncAll = () => {
+    if (!detailBtn) return;
+    const allOpen = cvItems.length && cvItems.every(i => i.classList.contains('is-open'));
+    detailBtn.setAttribute('aria-pressed', String(allOpen));
+    detailBtn.firstChild.textContent = allOpen ? 'Show minimal version' : 'Show detailed version';
+  };
+  document.querySelectorAll('.cv .item').forEach(item => {
+    const ul = item.querySelector(':scope > ul');
+    if (!ul) return;
+    let one = item.querySelector(':scope > .one');
+    if (!one) {
+      const first = ul.children[0];
+      one = document.createElement('p'); one.className = 'one'; one.textContent = first.textContent;
+      ul.before(one); first.remove();
+      if (!ul.children.length) { ul.remove(); return; }
+    }
+    const slide = document.createElement('div'); slide.className = 'slide';
+    const inner = document.createElement('div'); slide.appendChild(inner);
+    ul.replaceWith(slide); inner.appendChild(ul);
+    const sub = item.querySelector(':scope > .sub'); if (sub) inner.prepend(sub);
+    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'more-btn'; btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<span>see more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+    slide.after(btn);
+    item._set = open => {
+      item.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      btn.firstChild.textContent = open ? 'see less' : 'see more';
+    };
+    btn.addEventListener('click', () => { item._set(!item.classList.contains('is-open')); syncAll(); });
+    cvItems.push(item);
+  });
+  const setAll = on => { cvItems.forEach(i => i._set(on)); syncAll(); };
+  if (detailBtn) {
+    detailBtn.addEventListener('click', () => {
+      const on = detailBtn.getAttribute('aria-pressed') !== 'true';
+      setAll(on);
+      try { history.replaceState(null, '', on ? '#detailed' : location.pathname); } catch (e) {}
+    });
+    if (location.hash === '#detailed') setAll(true);
+    window.addEventListener('hashchange', () => setAll(location.hash === '#detailed'));
+  }
+
   labelMode(); paintMeta();
 }

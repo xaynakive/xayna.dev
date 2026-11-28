@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xayna’s Uni</title>
+<meta name="description" content="xayna’s computer science degree: every course, and the thing built for it.">
+<meta name="theme-color" content="#F6FAFE" id="tc">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="../assets/favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>
+(function(){try{var r=document.documentElement,t=localStorage.getItem('theme'),a=localStorage.getItem('accent');
+if(t==='light'||t==='dark')r.setAttribute('data-theme',t);
+if(a&&a!=='ocean'&&a!=='midnight')r.setAttribute('data-accent',a);
+var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!=='default')r.setAttribute('data-look',l);}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700;800&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <header>
+    <a class="logo" href="../" aria-label="xayna, home">xayna</a>
+    <div class="bar">
+      <nav class="links" aria-label="Sections"><a href="../#work">Work</a><a href="../#experience">Experience</a><a href="../about/">About</a><a href="../cv/">CV</a><a href="../#contact">Contact</a></nav>
+      <div class="pal">
+        <button class="icon paint" id="paint" type="button" aria-label="Accents and themes" aria-haspopup="true" aria-expanded="false"><span class="dot"></span></button>
+        <div class="palette" role="menu" aria-label="Appearance"><div class="titlebar"><span class="lights"><button class="light red" type="button" aria-label="Close"></button><span class="light yellow"></span><span class="light green"></span></span><span class="wtitle">Appearance</span></div><div class="wbody"><p class="lbl">Accent</p><div class="dots"><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Ocean accent" title="Ocean" data-accent="ocean"><i style="--c:#4A90C8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Rose accent" title="Rose" data-accent="rose"><i style="--c:#F0A9BE"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Lilac accent" title="Lilac" data-accent="lilac"><i style="--c:#BBA6EC"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Stars accent" title="Stars" data-accent="stars"><i style="--c:#E8D7B8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Golden Hour accent" title="Golden Hour" data-accent="golden"><i style="--c:#F2A54C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Forest accent" title="Forest" data-accent="forest"><i style="--c:#4F9C6C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sky accent" title="Sky" data-accent="sky"><i style="--c:#87CEEB"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sage accent" title="Sage" data-accent="sage"><i style="--c:#9CAF88"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Coral accent" title="Coral" data-accent="coral"><i style="--c:#FF8A7A"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Periwinkle accent" title="Periwinkle" data-accent="periwinkle"><i style="--c:#8B8FD9"></i></button></div><p class="lbl">Theme</p><div class="looks"><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="default"><span class="thumb" style="background:linear-gradient(160deg,#E3EEF8,#F7FAFD);--f:#1D1D1F"><i></i><i></i><i></i></span><b>Default</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="midnight"><span class="thumb" style="background:linear-gradient(160deg,#2E3849,#1B212B);--f:#F2EFE9"><i></i><i></i><i></i></span><b>Midnight</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="lavender"><span class="thumb" style="background:linear-gradient(160deg,#CBCDF7,#F3F3FE);--f:#28284A"><i></i><i></i><i></i></span><b>Lavender</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="rose"><span class="thumb" style="background:linear-gradient(160deg,#FFC1CC,#FFF0F2);--f:#4A0F17"><i></i><i></i><i></i></span><b>Rose</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="blush"><span class="thumb" style="background:linear-gradient(160deg,#FFD6E0,#FFF7F9);--f:#4B2830"><i></i><i></i><i></i></span><b>Blush</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="pearl"><span class="thumb" style="background:linear-gradient(160deg,#E4E4F4,#FFFFFF);--f:#26263F"><i></i><i></i><i></i></span><b>Pearl</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sky"><span class="thumb" style="background:linear-gradient(160deg,#BDE4FF,#F0FAFF);--f:#133247"><i></i><i></i><i></i></span><b>Sky</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sage"><span class="thumb" style="background:linear-gradient(160deg,#CFE1BE,#F5F9F0);--f:#26331F"><i></i><i></i><i></i></span><b>Sage</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="void"><span class="thumb" style="background:linear-gradient(160deg,#0b3d2a,#000000);--f:#00FF9F"><i></i><i></i><i></i></span><b>Void</b></button></div></div></div>
+      </div>
+      <button class="icon theme" id="mode" type="button" aria-label="Switch mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+      <button class="icon menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
+    </div>
+  </header>
+</div></div>
+<div class="sheet" id="sheet" aria-hidden="true"><nav aria-label="Menu"><a href="../#work"><b>Work</b><small>Things I've made</small><i aria-hidden="true">→</i></a><a href="../#experience"><b>Experience</b><small>Where I've worked</small><i aria-hidden="true">→</i></a><a href="../about/"><b>About</b><small>Me, as me</small><i aria-hidden="true">→</i></a><a href="../cv/"><b>CV</b><small>One page</small><i aria-hidden="true">→</i></a><a href="../#contact"><b>Contact</b><small>Say hello</small><i aria-hidden="true">→</i></a></nav><div class="foot"><p>Say hello at <a href="mailto:work@xayna.dev">work@xayna.dev</a></p></div></div>
+
+<div class="wrap">
+  <main>
+    <div class="intro">
+      <h1>uni</h1>
+      <p>Bachelor of Science, Computer Science<br>Lahore Garrison University<br>Oct 2023 – Jun 2027 (expected)</p>
+      <p>All the projects i built in uni, newest first. Most of them have a cat somewhere in them.</p>
+    </div>
+
+    <section class="sem" aria-labelledby="fall2026">
+      <h2 id="fall2026">Fall 2026 <span class="semtag">now</span></h2>
+      <ul class="work">
+        <li><div class="row">
+          <div class="top"><span class="name">Deep Learning</span></div>
+          <p class="proj"><b>A cat-coded project</b> · in progress: a deep learning build for cats, details soon</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Computer Vision</span></div>
+          <p class="proj"><b>A cat-coded project</b> · in progress: a real-world vision project, cats included</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Internet of Things</span></div>
+          <p class="proj"><b>A cat-coded hardware build</b> · in progress: real hardware, simulated first</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Final Year Project I</span></div>
+          <p class="proj"><b>Construction planning & progress system</b> · proposal approved, SRS in progress. Planning, cost estimation and progress tracking for residential builds, with a teammate</p>
+        </div></li>
+      </ul>
+    </section>
+
+    <section class="sem" aria-labelledby="spring2026">
+      <h2 id="spring2026">Spring 2026 <span class="semtag">semester 6 · SGPA 3.78</span></h2>
+      <ul class="work">
+        <li><div class="row">
+          <div class="top"><span class="name">Cloud Computing</span></div>
+          <p class="proj"><b>Secure Document Verification Platform</b> · AWS S3, RDS, IAM and CloudWatch</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Machine Learning</span></div>
+          <p class="proj"><b>Breeze v2</b> · an emotion classifier on a ~100k-sample dataset i built by hand, 6 models compared</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Compiler Construction</span></div>
+          <p class="proj"><b>CatCompiler</b> · a small cat-themed language and its compiler</p>
+        </div></li>
+      </ul>
+    </section>
+
+    <section class="sem" aria-labelledby="fall2025">
+      <h2 id="fall2025">Fall 2025 <span class="semtag">semester 5 · SGPA 3.45</span></h2>
+      <ul class="work">
+        <li><div class="row">
+          <div class="top"><span class="name">Artificial Intelligence</span></div>
+          <p class="proj"><b>Breeze v1</b> · the AI companion inside ShimmerOS</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">HCI & Computer Graphics</span></div>
+          <p class="proj"><b>A research paper on ShimmerOS</b> · studying how people use an OS-style web interface</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Web Technologies</span></div>
+          <p class="proj"><b>ShimmerOS</b> · a browser OS that remembers you with localStorage</p>
+        </div></li>
+      </ul>
+    </section>
+
+    <section class="sem" aria-labelledby="spring2025">
+      <h2 id="spring2025">Spring 2025 <span class="semtag">semester 4</span></h2>
+      <p class="cursed">i hate this semester.</p>
+    </section>
+
+    <section class="sem" aria-labelledby="fall2024">
+      <h2 id="fall2024">Fall 2024 <span class="semtag">semester 3 · SGPA 3.42</span></h2>
+      <ul class="work">
+        <li><div class="row">
+          <div class="top"><span class="name">Computer Organization & Assembly</span></div>
+          <p class="proj"><b>MeowTM</b> · a colourful 16-bit ATM in x86 assembly</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Data Structures</span></div>
+          <p class="proj"><b>Minecraft, analysed</b> · a look at the algorithms behind Minecraft</p>
+        </div></li>
+        <li><div class="row">
+          <div class="top"><span class="name">Entrepreneurship</span></div>
+          <p class="proj"><b>PixelFiles</b> · my animated and 3D presentation business</p>
+        </div></li>
+      </ul>
+    </section>
+
+    <section class="sem" aria-labelledby="spring2024">
+      <h2 id="spring2024">Spring 2024 <span class="semtag">semester 2 · SGPA 3.41</span></h2>
+      <ul class="work">
+        <li><div class="row">
+          <div class="top"><span class="name">Object Oriented Programming</span></div>
+          <p class="proj"><b>Candy Factory, rebuilt</b> · the same factory, now with every OOP concept in it</p>
+        </div></li>
+      </ul>
+    </section>
+
+    <section class="sem" aria-labelledby="fall2023">
+      <h2 id="fall2023">Fall 2023 <span class="semtag">semester 1 · SGPA 3.18</span></h2>
+      <ul class="work">
+        <li><div class="row">
+          <div class="top"><span class="name">Programming Fundamentals</span></div>
+          <p class="proj"><b>Candy Factory</b> · a candy factory in C++, plus Candyfloss, a cat chatbot with ASCII art animations and colourful text</p>
+        </div></li>
+      </ul>
+    </section>
+
+  </main>
+  <footer class="sign"><span>Signed with static &amp; sincerity, xayna</span><img class="dancer" src="../assets/cat.webp" alt="" width="87" height="51"></footer>
+</div>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

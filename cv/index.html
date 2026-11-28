@@ -21,14 +21,14 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<div class="wrap">
+<div class="topbar"><div class="wrap">
   <header>
     <a class="logo" href="../" aria-label="xayna, home">xayna</a>
     <div class="bar">
       <nav class="links" aria-label="Sections"><a href="../#work">Work</a><a href="../#experience">Experience</a><a href="../about/">About</a><a href="../cv/" aria-current="page">CV</a><a href="../#contact">Contact</a></nav>
       <div class="pal">
         <button class="icon paint" id="paint" type="button" aria-label="Accents and themes" aria-haspopup="true" aria-expanded="false"><span class="dot"></span></button>
-        <div class="palette" role="menu" aria-label="Appearance"><div class="titlebar"><span class="lights"><button class="light red" type="button" aria-label="Close"></button><span class="light yellow"></span><span class="light green"></span></span><span class="wtitle">Appearance</span></div><div class="wbody"><p class="lbl">Accent</p><div class="dots"><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Ocean accent" title="Ocean" data-accent="ocean"><i style="background:#4A90C8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Rose accent" title="Rose" data-accent="rose"><i style="background:#F0A9BE"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Lilac accent" title="Lilac" data-accent="lilac"><i style="background:#BBA6EC"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Stars accent" title="Stars" data-accent="stars"><i style="background:#E8D7B8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Golden Hour accent" title="Golden Hour" data-accent="golden"><i style="background:#F2A54C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Forest accent" title="Forest" data-accent="forest"><i style="background:#4F9C6C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sky accent" title="Sky" data-accent="sky"><i style="background:#87CEEB"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sage accent" title="Sage" data-accent="sage"><i style="background:#9CAF88"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Coral accent" title="Coral" data-accent="coral"><i style="background:#FF8A7A"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Periwinkle accent" title="Periwinkle" data-accent="periwinkle"><i style="background:#8B8FD9"></i></button></div><p class="lbl">Theme</p><div class="looks"><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="default"><span class="thumb" style="background:linear-gradient(160deg,#E3EEF8,#F7FAFD);--f:#1D1D1F"><i></i><i></i><i></i></span><b>Default</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="midnight"><span class="thumb" style="background:linear-gradient(160deg,#2E3849,#1B212B);--f:#F2EFE9"><i></i><i></i><i></i></span><b>Midnight</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="lavender"><span class="thumb" style="background:linear-gradient(160deg,#CBCDF7,#F3F3FE);--f:#28284A"><i></i><i></i><i></i></span><b>Lavender</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="rose"><span class="thumb" style="background:linear-gradient(160deg,#FFC1CC,#FFF0F2);--f:#4A0F17"><i></i><i></i><i></i></span><b>Rose</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="blush"><span class="thumb" style="background:linear-gradient(160deg,#FFD6E0,#FFF7F9);--f:#4B2830"><i></i><i></i><i></i></span><b>Blush</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="pearl"><span class="thumb" style="background:linear-gradient(160deg,#E4E4F4,#FFFFFF);--f:#26263F"><i></i><i></i><i></i></span><b>Pearl</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sky"><span class="thumb" style="background:linear-gradient(160deg,#BDE4FF,#F0FAFF);--f:#133247"><i></i><i></i><i></i></span><b>Sky</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sage"><span class="thumb" style="background:linear-gradient(160deg,#CFE1BE,#F5F9F0);--f:#26331F"><i></i><i></i><i></i></span><b>Sage</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="void"><span class="thumb" style="background:linear-gradient(160deg,#0b3d2a,#000000);--f:#00FF9F"><i></i><i></i><i></i></span><b>Void</b></button></div></div></div>
+        <div class="palette" role="menu" aria-label="Appearance"><div class="titlebar"><span class="lights"><button class="light red" type="button" aria-label="Close"></button><span class="light yellow"></span><span class="light green"></span></span><span class="wtitle">Appearance</span></div><div class="wbody"><p class="lbl">Accent</p><div class="dots"><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Ocean accent" title="Ocean" data-accent="ocean"><i style="--c:#4A90C8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Rose accent" title="Rose" data-accent="rose"><i style="--c:#F0A9BE"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Lilac accent" title="Lilac" data-accent="lilac"><i style="--c:#BBA6EC"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Stars accent" title="Stars" data-accent="stars"><i style="--c:#E8D7B8"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Golden Hour accent" title="Golden Hour" data-accent="golden"><i style="--c:#F2A54C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Forest accent" title="Forest" data-accent="forest"><i style="--c:#4F9C6C"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sky accent" title="Sky" data-accent="sky"><i style="--c:#87CEEB"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Sage accent" title="Sage" data-accent="sage"><i style="--c:#9CAF88"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Coral accent" title="Coral" data-accent="coral"><i style="--c:#FF8A7A"></i></button><button class="swatch" type="button" role="menuitemradio" aria-checked="false" aria-label="Periwinkle accent" title="Periwinkle" data-accent="periwinkle"><i style="--c:#8B8FD9"></i></button></div><p class="lbl">Theme</p><div class="looks"><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="default"><span class="thumb" style="background:linear-gradient(160deg,#E3EEF8,#F7FAFD);--f:#1D1D1F"><i></i><i></i><i></i></span><b>Default</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="midnight"><span class="thumb" style="background:linear-gradient(160deg,#2E3849,#1B212B);--f:#F2EFE9"><i></i><i></i><i></i></span><b>Midnight</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="lavender"><span class="thumb" style="background:linear-gradient(160deg,#CBCDF7,#F3F3FE);--f:#28284A"><i></i><i></i><i></i></span><b>Lavender</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="rose"><span class="thumb" style="background:linear-gradient(160deg,#FFC1CC,#FFF0F2);--f:#4A0F17"><i></i><i></i><i></i></span><b>Rose</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="blush"><span class="thumb" style="background:linear-gradient(160deg,#FFD6E0,#FFF7F9);--f:#4B2830"><i></i><i></i><i></i></span><b>Blush</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="pearl"><span class="thumb" style="background:linear-gradient(160deg,#E4E4F4,#FFFFFF);--f:#26263F"><i></i><i></i><i></i></span><b>Pearl</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sky"><span class="thumb" style="background:linear-gradient(160deg,#BDE4FF,#F0FAFF);--f:#133247"><i></i><i></i><i></i></span><b>Sky</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="sage"><span class="thumb" style="background:linear-gradient(160deg,#CFE1BE,#F5F9F0);--f:#26331F"><i></i><i></i><i></i></span><b>Sage</b></button><button class="tile" type="button" role="menuitemradio" aria-checked="false" data-look="void"><span class="thumb" style="background:linear-gradient(160deg,#0b3d2a,#000000);--f:#00FF9F"><i></i><i></i><i></i></span><b>Void</b></button></div></div></div>
       </div>
       <button class="icon theme" id="mode" type="button" aria-label="Switch mode">
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
@@ -37,7 +37,7 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
       <button class="icon menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
     </div>
   </header>
-</div>
+</div></div>
 <div class="sheet" id="sheet" aria-hidden="true"><nav aria-label="Menu"><a href="../#work"><b>Work</b><small>Things I've made</small><i aria-hidden="true">→</i></a><a href="../#experience"><b>Experience</b><small>Where I've worked</small><i aria-hidden="true">→</i></a><a href="../about/"><b>About</b><small>Me, as me</small><i aria-hidden="true">→</i></a><a href="../cv/"><b>CV</b><small>One page</small><i aria-hidden="true">→</i></a><a href="../#contact"><b>Contact</b><small>Say hello</small><i aria-hidden="true">→</i></a></nav><div class="foot"><p>Say hello at <a href="mailto:work@xayna.dev">work@xayna.dev</a></p></div></div>
 
 <div class="wrap" style="width:min(860px,100%)">
@@ -52,10 +52,11 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
         <span>Lahore, Pakistan</span>
         <a href="mailto:work@xayna.dev">work@xayna.dev</a>
         <a href="https://www.linkedin.com/in/xayna" target="_blank" rel="noopener">linkedin.com/in/xayna</a>
-        <a href="https://github.com/xaynakive" target="_blank" rel="noopener">github.com/xaynakive</a>
+        <span class="offpill" aria-disabled="true" title="tba Jan 1st, 2027">github.com/•••••••</span>
       </div>
-      <div class="status"><span class="live" aria-hidden="true"></span>Open to remote now · relocation from fall 2028</div>
+      <div class="status">Open to remote now · relocation from fall 2028</div>
       <a class="dl mdl" href="xayna-cv.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+      <button class="detail-btn" id="detail" type="button" aria-pressed="false"><span>Show detailed version</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
       <p class="summary">Design engineer with 7+ years of building for the web, from hand-coded Neocities pages to animated, interactive interfaces. I design every pixel and write the code that makes it move, with a background in applied ML and security.</p>
     </div>
 
@@ -63,7 +64,8 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
   <h2>Experience</h2>
   <div>
     <div class="item">
-      <div class="top"><h3>Growth &amp; Product Intern <small>· VetraAI</small></h3><span class="when"><span class="where">Remote (US)</span> · Nov 2026 – Present</span></div>
+      <div class="top"><h3>Product Growth &amp; Marketing Associate <small>· VetraAI</small></h3><span class="when"><span class="where">Remote (US)</span> · Nov 2026 – Present</span></div>
+      <p class="one" data-set="1">AI canvas tools, growth and user feedback</p>
       <ul>
         <li>Lead growth and outreach for an AI canvas tool for web-style slides, interactive demos and animations.</li>
         <li>Beta-tested the product before joining.</li>
@@ -72,6 +74,7 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
     </div>
     <div class="item">
       <div class="top"><h3>Software Engineering Fellow <small>· Hash</small></h3><span class="when"><span class="where">Remote (ID)</span> · Aug – Oct 2026</span></div>
+      <p class="one" data-set="1">Python, Flask and a Security Learning Journal, shipped through reviewed pull requests</p>
       <ul>
         <li>Selected as 1 of 16 fellows from 150+ applicants for the inaugural 8-week Cohort 1.</li>
         <li>Built a Security Learning Journal app in Flask and SQLite against a defined engineering brief.</li>
@@ -79,16 +82,24 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
       </ul>
     </div>
     <div class="item">
-      <div class="top"><h3>AI/ML Intern <small>· Call Connect AI</small></h3><span class="when"><span class="where">Remote (UK)</span> · Apr 2025 – Sep 2026</span></div>
-      <p class="sub">Intern, Jul – Sep 2026 · Contributor, Apr 2025 – Jul 2026</p>
+      <div class="top"><h3>AI/ML Intern, AI Modelling Team <small>· Call Connect AI</small></h3><span class="when"><span class="where">Remote (UK)</span> · Jun – Sep 2026</span></div>
+      <p class="one" data-set="1">Conversational AI for voice agents, emotion classification</p>
       <ul>
-        <li>Developed an NLP emotion-classification model for call-centre transcripts, detecting customer sentiment across multiple emotion categories.</li>
+        <li>Worked on conversational AI for voice agents in the AI Modelling Team at Evoogic Ltd, the company behind Call Connect AI.</li>
         <li>Systematically tested AI-generated responses and documented edge cases to improve output reliability and robustness.</li>
-        <li>Worked remotely with a UK-based team for 1.5 years, progressing from contributor to intern.</li>
       </ul>
     </div>
     <div class="item">
-      <div class="top"><h3>Founder &amp; Product Designer <small>· PixelFiles</small></h3><span class="when"><span class="where">Remote (CH)</span> · Nov 2024 – Oct 2026</span></div>
+      <div class="top"><h3>AI/ML Contributor <small>· Call Connect AI</small></h3><span class="when"><span class="where">Remote (UK)</span> · Apr 2025 – Jun 2026</span></div>
+      <p class="one" data-set="1">NLP and emotion classification for call-centre transcripts</p>
+      <ul>
+        <li>Developed an NLP emotion-classification model for call-centre transcripts, detecting customer sentiment across multiple emotion categories.</li>
+        <li>Worked remotely with a UK-based team, before joining as an intern.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Founder &amp; Product Designer <small>· PixelFiles</small></h3><span class="when"><span class="where">Remote</span> · Nov 2024 – Oct 2026</span></div>
+      <p class="one" data-set="1">Animated and 3D presentation decks, product design</p>
       <ul>
         <li>Founded a retro/VHS-inspired presentation-template studio for students, professionals and early-stage businesses.</li>
         <li>Designed 100+ animated slides across multiple themes, formats and colour systems.</li>
@@ -96,6 +107,7 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
     </div>
     <div class="item">
       <div class="top"><h3>Independent Web Developer &amp; Designer</h3><span class="when"><span class="where">Remote</span> · Jan 2019 – Dec 2025</span></div>
+      <p class="one" data-set="1">Carrd sites, Neocities, open source, digital art and animation</p>
       <ul>
         <li>Designed custom Carrd sites for creators and fan accounts, finding clients through Discord communities.</li>
         <li>Hand-coded Neocities sites in HTML and CSS, experimenting with expressive layouts.</li>
@@ -139,6 +151,7 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
     <h4>Applied AI/ML</h4>
     <div class="item">
       <div class="top"><h3>Breeze (EmoLens) <small>· emotion-aware intent classifier</small></h3></div>
+      <p class="one" data-set="1">Two versions: a Botpress AI companion for ShimmerOS, then an emotion classifier on a ~100k-sample dataset</p>
       <p class="sub">Botpress, Python, Flask, Groq / LLaMA 3</p>
       <ul>
         <li><b>v1 · AI course:</b> Built Breeze as the AI companion inside ShimmerOS on Botpress, grounded in a 96-page knowledge base I wrote covering its world, response modes, tone shifting and wellness guidelines.</li>
@@ -147,7 +160,7 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
       </ul>
     </div>
     <div class="item">
-      <div class="top"><h3><a href="https://xaynakive.github.io/purrsona">PurrSona</a> <small>· in-browser ML personality engine</small></h3></div>
+      <div class="top"><h3>PurrSona <small>· in-browser ML personality engine</small></h3></div>
       <p class="sub">ONNX, JavaScript</p>
       <ul><li>Ran a gradient-boosting model fully client-side through ONNX: no server, no data leaves the browser.</li></ul>
     </div>
@@ -180,10 +193,12 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
   <div>
     <div class="item">
       <div class="top"><h3>Founder <small>· CS Network</small></h3><span class="when">Jun 2024 – Present</span></div>
+      <p class="one" data-set="1">WhatsApp-based peer learning, 500+ students</p>
       <ul><li>Founded a peer-learning tech community at my university that grew to 500+ members and still runs.</li></ul>
     </div>
     <div class="item">
       <div class="top"><h3>President &amp; Chair <small>· ACM Student Chapter, LGU</small></h3><span class="when">Sep 2026 – Present</span></div>
+      <p class="one" data-set="1">Reviving the chapter, events, community</p>
       <ul>
         <li>Pitched and revived the university's ACM chapter and got it approved.</li>
         <li>Led operations and recruitment, overseeing chapter activities and making key decisions.</li>
@@ -191,10 +206,12 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
     </div>
     <div class="item">
       <div class="top"><h3>Technical Co-Head <small>· IEEE Student Branch, LGU</small></h3></div>
+      <p class="one" data-set="1">Technical workshops and branch activities</p>
       <ul><li>Co-led the branch's technical side.</li></ul>
     </div>
     <div class="item">
       <div class="top"><h3>Campus Lead &amp; Founding Member <small>· Cyberster</small></h3><span class="when">Sep 2025 – Mar 2026</span></div>
+      <p class="one" data-set="1">Cybersecurity community, campus chapter</p>
       <ul>
         <li>Completed Cyberster's Batch 1 cybersecurity programme as a founding community member, then led its campus chapter at LGU.</li>
         <li>Contributed technical documentation, media and frontend work, later moved into internal management.</li>
@@ -208,10 +225,12 @@ var l=localStorage.getItem('look');if(a==='midnight'&&!l)l='midnight';if(l&&l!==
   <div>
     <div class="item">
       <div class="top"><h3>Organizing Team <small>· Cyberfest 2026, Tech Hierarchy</small></h3><span class="when">2026</span></div>
+      <p class="one" data-set="1">Planning and running a cybersecurity festival</p>
       <ul><li>Core organizer for Cyberfest 2026.</li></ul>
     </div>
     <div class="item">
       <div class="top"><h3>Creative &amp; Media Team <small>· Tech Hierarchy</small></h3><span class="when">2026</span></div>
+      <p class="one" data-set="1">Event certificates, designed and batch-generated</p>
       <ul><li>Designed and batch-generated participant certificates.</li></ul>
     </div>
   </div>
