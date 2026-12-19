@@ -172,3 +172,15 @@
 
   labelMode(); paintMeta();
 }
+
+/* launch marquee: days left until January 1, 2027 (Lahore time) */
+{
+  const left = document.querySelectorAll('.mq-left');
+  if (left.length) {
+    const launch = Date.parse('2027-01-01T00:00:00+05:00');
+    const days = Math.ceil((launch - Date.now()) / 864e5);
+    const text = days > 1 ? `${days} days` : days === 1 ? '1 day' : null;
+    if (text) left.forEach((el) => { el.textContent = text; });
+    else document.querySelector('.marquee')?.remove();
+  }
+}

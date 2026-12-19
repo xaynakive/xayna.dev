@@ -498,16 +498,21 @@ html{ scroll-padding-top:84px; }
   .chip{ font-size:12.5px; }
 }
 
-/* launch marquee (home page only) */
-.marquee{ overflow:hidden; background:var(--accent-soft); border-bottom:1px solid color-mix(in srgb,var(--accent) 22%,transparent); color:var(--ink); font:500 12.5px/1 var(--body); letter-spacing:.02em; padding:9px 0; user-select:none; }
-.mq-track{ display:flex; width:max-content; animation:mq 38s linear infinite; }
+/* launch marquee (home page only): a fixed badge, then a ticker that fades out at both edges */
+.marquee{ display:flex; align-items:center; gap:14px; padding:0 0 0 16px; height:38px; background:color-mix(in srgb,var(--accent) 9%,var(--bg)); border-bottom:1px solid color-mix(in srgb,var(--accent) 20%,transparent); color:var(--text); font:500 12.5px/1 var(--body); user-select:none; overflow:hidden; }
+.mq-badge{ flex:none; display:flex; align-items:center; gap:7px; margin:0; padding:5px 10px 5px 9px; border-radius:999px; background:var(--accent); color:var(--bg); font:600 11px/1 var(--body); letter-spacing:.06em; text-transform:uppercase; }
+.mq-dot{ width:6px; height:6px; border-radius:50%; background:currentColor; animation:mq-pulse 1.8s ease-in-out infinite; }
+.mq-view{ flex:1; min-width:0; overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent); mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent); }
+.mq-track{ display:flex; width:max-content; animation:mq 46s linear infinite; }
 .marquee:hover .mq-track{ animation-play-state:paused; }
 .mq-group{ display:flex; align-items:center; }
-.mq-group span{ padding:0 18px; white-space:nowrap; }
-.mq-group i{ font-style:normal; color:var(--accent); }
+.mq-group span{ padding:0 16px; white-space:nowrap; }
+.mq-group b{ font-weight:600; color:var(--ink); }
+.mq-group i{ font-style:normal; font-size:11px; color:var(--accent); }
 @keyframes mq{ to{ transform:translateX(-50%); } }
+@keyframes mq-pulse{ 50%{ opacity:.35; transform:scale(.75); } }
+@media (max-width:560px){ .marquee{ padding-left:10px; gap:8px; } .mq-badge{ font-size:10px; padding:5px 8px; } }
 @media (prefers-reduced-motion:reduce){
-  .mq-track{ animation:none; width:100%; justify-content:center; }
+  .mq-track,.mq-dot{ animation:none; }
   .mq-group[aria-hidden]{ display:none; }
-  .mq-group span:not(:first-child), .mq-group i:not(:nth-child(2)){ display:none; }
 }
